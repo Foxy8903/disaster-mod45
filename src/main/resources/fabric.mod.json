@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "naturaldisasters",
+  "version": "${version}",
+  "name": "Natural Disasters",
+  "description": "A prototype disaster system with command-triggered weather and nature events.",
+  "authors": ["Natural Disasters Team"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["nl.naturaldisasters.NaturalDisasters"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
